@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A380 Flight Simulator</title>
+</head>
+<body>
+  <div id="app">
+    <div class="topbar">
+      <div class="brand"><span class="brand-mark">✈</span><div><b>A380 FLIGHT</b><small>SIMULATOR</small></div></div>
+      <div class="status"><span class="live-dot"></span> محاكاة مباشرة <span class="divider">|</span><span id="phase">على المدرج</span></div>
+      <button id="cameraBtn" class="top-btn">◉ <span>تغيير الكاميرا</span></button>
+    </div>
+    <div id="viewport"></div>
+    <section class="hud">
+      <div class="instrument"><small>السرعة</small><strong><span id="speed">0</span> <em>عقدة</em></strong><div class="meter"><i id="speedMeter"></i></div></div>
+      <div class="instrument"><small>الارتفاع</small><strong><span id="altitude">0</span> <em>قدم</em></strong><div class="meter"><i id="altMeter"></i></div></div>
+      <div class="instrument"><small>الاتجاه</small><strong><span id="heading">000</span><em>°</em></strong><div class="meter"><i id="headingMeter"></i></div></div>
+      <div class="instrument"><small>قوة المحركات</small><strong><span id="throttle">0</span><em>%</em></strong><div class="meter"><i id="throttleMeter"></i></div></div>
+    </section>
+    <aside class="help">
+      <div class="help-title"><span>⌨</span> أدوات التحكم</div>
+      <div class="keys"><span><kbd>W</kbd> زيادة الدفع</span><span><kbd>S</kbd> تقليل الدفع</span><span><kbd>↑</kbd><kbd>↓</kbd> رفع / خفض المقدمة</span><span><kbd>A</kbd><kbd>D</kbd> ميلان الطائرة</span><span><kbd>Q</kbd><kbd>E</kbd> انعطاف</span><span><kbd>G</kbd> عجلات الهبوط</span><span><kbd>C</kbd> تغيير الكاميرا</span><span><kbd>R</kbd> إعادة البداية</span></div>
+      <p>استخدم لوحة المفاتيح للتحكم بالطائرة. ارفع الدفع تدريجياً ثم ارفع مقدمة الطائرة للإقلاع.</p>
+    </aside>
+    <div class="bottom-note"><span class="live-dot"></span> A380 • بيئة ثلاثية الأبعاد • تحكم حر</div>
+    <div id="loading" class="loading"><div class="spinner"></div><b>جاري تجهيز الطائرة...</b><small>تحميل نموذج A380 والبيئة ثلاثية الأبعاد</small></div>
+    <div id="error" class="error hidden"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
